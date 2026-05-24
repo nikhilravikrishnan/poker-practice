@@ -1,0 +1,16 @@
+{
+  "name": "poker-practice",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun --hot src/server.ts",
+    "build": "bun build src/main.ts --outdir=dist --minify --target=browser && cp index.html dist/ && cp -R public dist/ 2>/dev/null || true",
+    "test": "bun test",
+    "typecheck": "bunx tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5.5.0"
+  }
+}
